@@ -30,7 +30,7 @@
 
 ## 🌍 Let’s Connect
 💬 Always open to learn and share ideas with other coders  
-📧 Reach me at: **zcode137@gmail.com**  
+📧 Reach me at: **bqmanagement.co.tz@gmail.com**  
 
 ---
 
